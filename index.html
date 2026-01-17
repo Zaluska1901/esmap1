@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestione Turni Laboratorio</title>
+    <link rel="stylesheet" href="grafica/style.css">
+    <script src="javaù/script.js"></script>
+</head>
+<body>
+
+<h1>Gestione turni laboratorio</h1>
+
+<div class="box">
+    <button onclick="stampaTurni()">Stampa turni</button>
+    <button onclick="conta()">Conta turni e studenti</button>
+</div>
+
+<div class="box">
+    <input type="text" id="studenteCerca" placeholder="Codice studente">
+    <button onclick="cercaStudente()">Cerca studente</button>
+</div>
+
+<div class="box">
+    <input type="text" id="turnoAdd" placeholder="Turno (es. 10:00-11:00)">
+    <input type="text" id="studenteAdd" placeholder="Studente">
+    <button onclick="aggiungiStudente()">Aggiungi studente</button>
+</div>
+
+<div class="box">
+    <input type="text" id="turnoRem" placeholder="Turno">
+    <input type="text" id="studenteRem" placeholder="Studente">
+    <button onclick="rimuoviStudente()">Rimuovi studente</button>
+</div>
+
+<div class="box">
+    <input type="number" id="minStudenti" placeholder="N minimo studenti">
+    <button onclick="turniMin()">Turni con almeno N studenti</button>
+</div>
+
+<div class="box">
+    <button onclick="turnoMax()">Turno con più studenti</button>
+</div>
+
+<div id="output"></div>
+</body>
+</html>
